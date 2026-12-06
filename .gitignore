@@ -1,0 +1,5 @@
+__pyrache__/
+*.pyc
+.venv/
+venv/
+.env
